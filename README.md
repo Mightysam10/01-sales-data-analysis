@@ -121,3 +121,19 @@ It highlights the importance of data quality, statistical analysis and visualisa
 Project Type: Exploratory Data Analysis (EDA)
 Author: Mightysam10
 Tools: Python, Pandas, NumPy, Matplotlib, Seaborn
+
+---
+
+## 📊 Project Visualizations
+
+### 1. Product Sales Performance
+![Product Sales Performance](images/sales_performance.png)
+
+### 2. Revenue Contribution by Product
+![Revenue Contribution](images/revenue_contribution.png)
+
+### 3. Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+### 4. Revenue Distribution
+![Revenue Distribution](images/revenue_distribution.png)
